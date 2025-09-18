@@ -4,8 +4,8 @@ passwd:
   users:
     - name: core
       ssh_authorized_keys:
-        - YOUR_SSH_PUB_KEY_HERE
-      password_hash: YOUR_GOOD_PASSWORD_HASH_HERE
+        - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMPdPkR4CtYCMhTzhFXzEDUTUFdmyk4mHFSUTNrVdh7i adminaccount@Admins-MacBook-Pro.local
+      password_hash: $y$j9T$8FU8mMPxDqbfSbDUvKBNf/$HLi1SD4YF1SyqFISbD9DfbQPqtQnW3q4jJvcuX9dR45
 storage:
   directories:
     - path: /etc/ucore-autorebase
